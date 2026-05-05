@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frieren: Beyond Journey's End</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+    <div class="noise"></div>
+    <!-- PRELOADER MINIMALISTA (Lando Norris style) -->
+    <div id="preloader" class="lando-preloader">
+        <div class="preloader-content">
+            <span class="preloader-word">REUNINDO</span>
+            <span class="preloader-word">MANA...</span>
+        </div>
+        <div class="preloader-progress"></div>
+    </div>
+
+    <!-- CURSOR FRAGMENTS -->
+    <div class="cursor-fragment cf-1"></div>
+    <div class="cursor-fragment cf-2"></div>
+    <div class="cursor-fragment cf-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-kanji">フリーレン</span>
+            <span class="logo-name">Frieren</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link">A Elfa</a>
+            <a href="#story" class="nav-link">A Obra</a>
+            <a href="#characters" class="nav-link">Personagens</a>
+            <a href="#magic" class="nav-link">Magia</a>
+            <a href="#arcs" class="nav-link">Arcos</a>
+            <a href="#world" class="nav-link">Mundo</a>
+            <a href="#legacy" class="nav-link">Legado</a>
+        </div>
+        <div class="nav-toggle" id="navToggle">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ═══════════════════════════════════════ -->
+        <!-- 1. HERO — A Passagem do Tempo -->
+        <!-- ═══════════════════════════════════════ -->
+        <section id="hero" class="hero">
+            <div class="hero-bg">
+                <video autoplay loop muted playsinline class="hero-video">
+                    <source src="assets/c5l18gm0zksd1.mp4" type="video/mp4">
+                </video>
+
+                <div class="hero-gradient"></div>
+                <div class="hero-runes" id="heroRunes"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    <span class="eyebrow-text">Uma jornada além do tempo</span>
+                    <span class="eyebrow-line"></span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="ht-line ht-sub">葬送の</span>
+                    <span class="ht-line ht-main">Frieren</span>
+                    <span class="ht-line ht-rest">Beyond Journey's End</span>
+                </h1>
+                <p class="hero-quote">
+                    "Ela viveu por mil anos. Mas nunca soube o que era perder — até que aprendeu a sentir."
+                </p>
+                <div class="hero-cta">
+                    <a href="#story" class="cta-btn">
+                        <span>Explorar a Obra</span>
+                        <svg viewBox="0 0 24 24" width="18">
+                            <path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-character">
+                <div class="char-halo"></div>
+                <img src="assets/frieren-hero.png" alt="Frieren" class="hero-char-img" id="heroCharImg"
+                    onerror="this.style.display='none'">
+                <div class="char-sigil">
+                    <svg viewBox="0 0 300 300" class="char-sigil-svg">
+                        <circle cx="150" cy="150" r="130" fill="none" stroke="rgba(212,175,55,0.15)" stroke-width="1" />
+                        <circle cx="150" cy="150" r="100" fill="none" stroke="rgba(212,175,55,0.1)" stroke-width="1"
+                            stroke-dasharray="4 8" />
+                        <circle cx="150" cy="150" r="70" fill="none" stroke="rgba(163,196,220,0.2)" stroke-width="1" />
+                        <polygon points="150,40 247,205 53,205" fill="none" stroke="rgba(212,175,55,0.1)"
+                            stroke-width="1" />
+                        <polygon points="150,260 53,95 247,95" fill="none" stroke="rgba(212,175,55,0.08)"
+                            stroke-width="1" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="hero-scroll">
+                <div class="scroll-rune">᛭</div>
+                <div class="scroll-line"></div>
+                <div class="scroll-label">Rolar</div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- 2. STORY — A Obra e Sua Essência -->
+        <!-- ═══════════════════════════════════════ -->
+        <section id="story" class="story-section">
+            <div class="story-bg-text">FRIEREN</div>
+            <div class="container">
+                <div class="story-header gs_reveal">
+                    <div class="section-label">A Obra</div>
+                    <h2 class="section-title">O Herói Derrotou o Rei Demônio.<br>E Então, o Tempo Passou.</h2>
+                </div>
+                <div class="story-grid">
+                    <div class="story-main gs_reveal">
+                        <p class="story-lead">Frieren é uma elfa maga de <span class="highlight-gold">mil
+                                anos</span>.Ela derrotou o Rei Demônio ao lado de
+                            Himmel, o Herói. Mas a jornada de 10 anos foi apenas um piscar de olhos para ela — e ela não
+                            aproveitou o tempo para conhecê-los de verdade.</p>
+                        <p class="story-body">Após a morte de Himmel, Frieren parte em uma nova jornada para compreender
+                            os humanos — especialmente aqueles que já partiram. Acompanhada por Fern, uma aprendiz maga,
+                            e Stark, um guerreiro, ela busca Aureole: a terra onde dizem que as almas dos mortos
+                            descansam.</p>
+                        <p class="story-body">Mais do que uma jornada de aventura, Frieren é uma obra sobre <em>luto,
+                                memória e o que significa realmente conhecer alguém</em>. É uma reflexão melancólica
+                            sobre o tempo que não pode ser recuperado.</p>
+                        <div class="story-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Mangá</span>
+                                <span class="meta-value">Kanehito Yamada (história) · Tsukasa Abe (arte)</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Publicação</span>
+                                <span class="meta-value">Weekly Shōnen Sunday · 2020 – presente</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Anime</span>
+                                <span class="meta-value">Madhouse · 28 episódios · 2023-2024</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Gênero</span>
+                                <span class="meta-value">Fantasy · Seinen · Slice of Life</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="story-aside gs_reveal gs_reveal_fromRight">
+                        <div class="aside-card">
+                            <div class="aside-icon"><img src="assets/time-icon.png" alt="Time"
+                                    onerror="this.outerHTML='⧖'"></div>
+                            <h3>A Perspectiva do Tempo</h3>
+                            <p>Para humanos, 10 anos é uma vida. Para Frieren, é uma memória distante. Essa dissonância
+                                temporal é o coração da obra: como se relacionar com seres cujas vidas são um flash
+                                comparadas à eternidade?</p>
+                        </div>
+                        <div class="aside-card">
+                            <div class="aside-icon"><img src="assets/star-icon.png" alt="Star"
+                                    onerror="this.outerHTML='✦'"></div>
+                            <h3>Prêmios e Reconhecimento</h3>
+                            <p>Vencedor do Manga Taisho 2021, indicado ao Eisner Award, e o anime foi aclamado como um
+                                dos melhores da temporada de outono de 2023, com nota 9+ no MyAnimeList.</p>
+                        </div>
+                        <div class="aside-card">
+                            <div class="aside-icon"><img src="assets/diamond-icon.png" alt="Diamond"
+                                    onerror="this.outerHTML='◈'"></div>
+                            <h3>Além do Gênero</h3>
+                            <p>Frieren subverte o gênero isekai/high fantasy ao colocar a jornada épica no passado. O
+                                presente é quieto, introspectivo — uma viagem não de salvação do mundo, mas de cura
+                                interior.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- 3. CHARACTERS — Os Personagens -->
+        <!-- ═══════════════════════════════════════ -->
+        <section id="characters" class="characters-section">
+            <div class="manga-theme-bg">
+                <div class="manga-sky"></div>
+                <div class="manga-cover-art"></div>
+                <div class="manga-magic-dust"></div>
+                <div class="manga-clouds-bottom"></div>
+            </div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">O Elenco</span>
+                    <h2 class="section-title">Aqueles que cruzaram o caminho</h2>
+                </div>
+                <div class="container">
+                    <div class="section-header gs_reveal">
+                        <div class="section-label">Elenco</div>
+                        <h2 class="section-title">Os Que Ficaram, Os Que Partiram</h2>
+                        <p class="section-subtitle">Cada personagem carrega um peso diferente do tempo.</p>
+                    </div>
+
+                    <!-- Grupo Principal -->
+                    <div class="char-group-label gs_reveal">— Grupo Atual —</div>
+                    <div class="chars-grid main-party">
+
+                        <div class="char-card featured gs_reveal" data-char="frieren">
+                            <div class="char-card-bg"></div>
+                            <div class="char-accent-line"></div>
+                            <div class="char-portrait">
+                                <div class="char-portrait-frame">
+                                    <img src="assets/Design sem nome.png" alt="Frieren"
+                                        style="width: 100%; height: 280px; object-fit: cover; object-position: top; overflow: hidden;">
+                                </div>
+                                <div class="char-aura frieren-aura"></div>
+                            </div>
+                            <div class="char-info">
+                                <div class="char-role">Maga · Protagonista</div>
+                                <h3 class="char-name">Frieren</h3>
+                                <div class="char-stat-bar">
+                                    <span class="stat-label">Poder Mágico</span>
+                                    <div class="stat-track">
+                                        <div class="stat-fill" style="--fill: 98%"></div>
+                                    </div>
+                                </div>
+                                <p class="char-desc">Uma elfa com mais de mil anos de vida. Membro do lendário grupo que
+                                    derrotou o Rei Demônio. Seu poder é imenso, mas seu coração estava adormecido — até
+                                    aprender a sentir a passagem do tempo através dos humanos que amou.</p>
+                                <div class="char-tags">
+                                    <span>Suprimir Mana</span>
+                                    <span>Zoltraak</span>
+                                    <span>Magia Proibida</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="char-card featured gs_reveal" data-char="fern">
+                            <div class="char-card-bg"></div>
+                            <div class="char-accent-line"></div>
+                            <div class="char-portrait">
+                                <div class="char-portrait-frame">
+                                    <img src="assets/Design sem nome (2).png" alt="Frieren"
+                                        style="width: 100%; height: 280px; object-fit: cover; object-position: top; overflow: hidden;">
+                                    <div class="char-placeholder fern-placeholder">フェルン</div>
+                                </div>
+                                <div class="char-aura fern-aura"></div>
+                            </div>
+                            <div class="char-info">
+                                <div class="char-role">Maga · Aprendiz de Frieren</div>
+                                <h3 class="char-name">Fern</h3>
+                                <div class="char-stat-bar">
+                                    <span class="stat-label">Velocidade de Conjuração</span>
+                                    <div class="stat-track">
+                                        <div class="stat-fill" style="--fill: 92%"></div>
+                                    </div>
+                                </div>
+                                <p class="char-desc">Órfã criada pelo Padre Heiter, Fern se tornou aprendiz de Frieren
+                                    ainda
+                                    jovem. Sua velocidade de conjuração é extraordinária — fruto de anos de treinamento
+                                    obsessivo. Fria por fora, mas profundamente leal e expressiva com Stark.</p>
+                                <div class="char-tags">
+                                    <span>Zoltraak Básico</span>
+                                    <span>Alta Velocidade</span>
+                                    <span>Disparo Simultâneo</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="char-card featured gs_reveal" data-char="stark">
+                            <div class="char-card-bg"></div>
+                            <div class="char-accent-line"></div>
+                            <div class="char-portrait">
+                                <div class="char-portrait-frame">
+                                    <img src="assets/Design sem nome (1).png" alt="Frieren"
+                                        style="width: 100%; height: 280px; object-fit: cover; object-position: top; overflow: hidden;">
+                                    <div class="char-placeholder stark-placeholder">シュタルク</div>
+                                </div>
+                                <div class="char-aura stark-aura"></div>
+                            </div>
+                            <div class="char-info">
+                                <div class="char-role">Guerreiro · Discípulo de Eisen</div>
+                                <h3 class="char-name">Stark</h3>
+                                <div class="char-stat-bar">
+                                    <span class="stat-label">Força Física</span>
+                                    <div class="stat-track">
+                                        <div class="stat-fill" style="--fill: 97%"></div>
+                                    </div>
+                                </div>
+                                <p class="char-desc">Discípulo de Eisen, o guerreiro anão do grupo original. Stark é
+                                    genuinamente covarde — mas seu instinto de sobrevivência e o amor por Fern o
+                                    impulsionam
+                                    a feitos que assustam até os mais fortes. Um gigante de coração.</p>
+                                <div class="char-tags">
+                                    <span>Aura de Guerreiro</span>
+                                    <span>Força Bruta</span>
+                                    <span>Instinto de Sobrevivência</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grupo Original -->
+                    <div class="char-group-label gs_reveal" style="margin-top: 5rem;">— O Grupo do Herói —</div>
+                    <div class="chars-grid legacy-party">
+
+                        <div class="char-card legacy gs_reveal" data-char="himmel">
+                            <div class="legacy-badge">Herói</div>
+                            <div class="char-portrait small">
+                                <div class="char-portrait-frame">
+                                    <div class="char-placeholder himmel-placeholder">ヒンメル</div>
+                                </div>
+                            </div>
+                            <div class="char-info">
+                                <div class="char-role">Herói · Líder</div>
+                                <h3 class="char-name">Himmel</h3>
+                                <p class="char-desc">O Herói que derrotou o Rei Demônio. Carismático, nobre e
+                                    genuinamente
+                                    bom. Amava Frieren em silêncio — e era ele quem insistia em parar para ver o chuva
+                                    de
+                                    meteoros. Sua morte desperta Frieren para o valor do tempo.</p>
+                                <blockquote class="char-quote">"Eu queria que você se lembrasse de mim."</blockquote>
+                            </div>
+                        </div>
+
+                        <div class="char-card legacy gs_reveal" data-char="heiter">
+                            <div class="legacy-badge">Padre</div>
+                            <div class="char-portrait small">
+                                <div class="char-portrait-frame">
+                                    <div class="char-placeholder heiter-placeholder">ハイター</div>
+                                </div>
+                            </div>
+                            <div class="char-info">
+                                <div class="char-role">Padre · Curandeiro</div>
+                                <h3 class="char-name">Heiter</h3>
+                                <p class="char-desc">O padre que adotou Fern e a entregou aos cuidados de Frieren.
+                                    Sábio,
+                                    irônico e alcóolatra confesso. Sua última conversa com Frieren — onde ele a convence
+                                    a
+                                    aceitar Fern como aprendiz — é uma das cenas mais tocantes da obra.</p>
+                                <blockquote class="char-quote">"Você tem tempo demais para viver, então use um pouco
+                                    dele
+                                    nela."</blockquote>
+                            </div>
+                        </div>
+
+                        <div class="char-card legacy gs_reveal" data-char="eisen">
+                            <div class="legacy-badge">Guerreiro</div>
+                            <div class="char-portrait small">
+                                <div class="char-portrait-frame">
+                                    <div class="char-placeholder eisen-placeholder">アイゼン</div>
+                                </div>
+                            </div>
+                            <div class="char-info">
+                                <div class="char-role">Anão · Guerreiro</div>
+                                <h3 class="char-name">Eisen</h3>
+                                <p class="char-desc">O guerreiro anão do grupo original. Silencioso, sólido como uma
+                                    rocha.
+                                    Mentor de Stark. Ainda vivo — mas velho demais para a nova jornada. Sua recusa em
+                                    acompanhar Frieren é um dos momentos mais pesados da série.</p>
+                                <blockquote class="char-quote">"Fui eu quem escolheu o caminho do guerreiro. Que ele
+                                    siga o
+                                    dele."</blockquote>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- ═══════════════════════════════════════ -->
+                    <!-- NOVO: COLECIONÁVEIS — Cajados & Grimórios -->
+                    <!-- ═══════════════════════════════════════ -->
+                    <section class="collectibles-section" id="collectibles">
+                        <div class="container">
+                            <div class="section-header gs_reveal">
+                                <div class="section-label">Artefatos</div>
+                                <h2 class="section-title">Cajados &amp; Grimórios</h2>
+                                <p class="section-subtitle">Cada artefato carrega o resíduo de mana de gerações
+                                    passadas.</p>
+                            </div>
+                            <div class="collectibles-grid">
+
+                                <div class="collect-card gs_reveal" data-aura="zoltraak">
+                                    <div class="collect-card-inner">
+                                        <div class="collect-icon">🪄</div>
+                                        <div class="collect-aura"></div>
+                                        <div class="collect-info">
+                                            <div class="collect-category">Cajado Lendário</div>
+                                            <h3 class="collect-name">Cajado de Frieren</h3>
+                                            <p class="collect-desc">O cajado primário de Frieren. Canalizador de mana
+                                                suprimida por
+                                                séculos. Cada enchimento contém a memória de feitiços há muito
+                                                esquecidos.</p>
+                                            <div class="collect-stat">
+                                                <span class="cs-label">Poder de Mana</span>
+                                                <div class="cs-bar">
+                                                    <div class="cs-fill" style="--w:98%"></div>
+                                                </div>
+                                            </div>
+                                            <div class="collect-rune">Ψ</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="collect-card gs_reveal" data-aura="gold">
+                                    <div class="collect-card-inner">
+                                        <div class="collect-icon"><img src="assets/star-icon.png" alt="Star"
+                                                onerror="this.outerHTML='✦'"></div>
+                                        <div class="collect-aura"></div>
+                                        <div class="collect-info">
+                                            <div class="collect-category">Relíquia Flamme</div>
+                                            <h3 class="collect-name">Cajado da Mestra Flamme</h3>
+                                            <p class="collect-desc">Usado por Flamme para codificar a técnica de
+                                                supressão. Diz-se
+                                                que ainda pulsa com a assinatura de mana dourada da primeira discípula
+                                                humana.</p>
+                                            <div class="collect-stat">
+                                                <span class="cs-label">Antiguidade</span>
+                                                <div class="cs-bar">
+                                                    <div class="cs-fill gold" style="--w:100%"></div>
+                                                </div>
+                                            </div>
+                                            <div class="collect-rune">Σ</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="collect-card gs_reveal" data-aura="teal">
+                                    <div class="collect-card-inner">
+                                        <div class="collect-icon">📖</div>
+                                        <div class="collect-aura"></div>
+                                        <div class="collect-info">
+                                            <div class="collect-category">Grimório Antigo</div>
+                                            <h3 class="collect-name">Grimório de Magia Proibida</h3>
+                                            <p class="collect-desc">Um dos textos que Frieren coleta em suas viagens.
+                                                Contém
+                                                feitiços sem utilidade prática — como fazer flores florescerem sob a
+                                                neve.
+                                                Inestimável para ela.</p>
+                                            <div class="collect-stat">
+                                                <span class="cs-label">Raridade</span>
+                                                <div class="cs-bar">
+                                                    <div class="cs-fill teal" style="--w:85%"></div>
+                                                </div>
+                                            </div>
+                                            <div class="collect-rune">Ω</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="collect-card gs_reveal" data-aura="serie">
+                                    <div class="collect-card-inner">
+                                        <div class="collect-icon">🔮</div>
+                                        <div class="collect-aura"></div>
+                                        <div class="collect-info">
+                                            <div class="collect-category">Artefato de Serie</div>
+                                            <h3 class="collect-name">Orbe da Grande Maga</h3>
+                                            <p class="collect-desc">Canalizador pessoal de Serie. Nenhum mago humano
+                                                consegue sequer
+                                                levantar sem sentir o peso de séculos de magia comprimida. Considerado
+                                                inacessível.
+                                            </p>
+                                            <div class="collect-stat">
+                                                <span class="cs-label">Poder Bruto</span>
+                                                <div class="cs-bar">
+                                                    <div class="cs-fill serie" style="--w:100%"></div>
+                                                </div>
+                                            </div>
+                                            <div class="collect-rune">Δ</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="collect-card gs_reveal" data-aura="zoltraak">
+                                    <div class="collect-card-inner">
+                                        <div class="collect-icon">⚡</div>
+                                        <div class="collect-aura"></div>
+                                        <div class="collect-info">
+                                            <div class="collect-category">Cajado de Aprendiz</div>
+                                            <h3 class="collect-name">Cajado de Fern</h3>
+                                            <p class="collect-desc">Forjado para a velocidade de conjuração excepcional
+                                                de Fern.
+                                                Permite disparos de Zoltraak simultâneos sem perda de precisão.</p>
+                                            <div class="collect-stat">
+                                                <span class="cs-label">Velocidade</span>
+                                                <div class="cs-bar">
+                                                    <div class="cs-fill" style="--w:92%"></div>
+                                                </div>
+                                            </div>
+                                            <div class="collect-rune">ζ</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="collect-card gs_reveal" data-aura="gold">
+                                    <div class="collect-card-inner">
+                                        <div class="collect-icon">📜</div>
+                                        <div class="collect-aura"></div>
+                                        <div class="collect-info">
+                                            <div class="collect-category">Texto Sagrado</div>
+                                            <h3 class="collect-name">Pergaminhos de Aureole</h3>
+                                            <p class="collect-desc">Fragmentos de mapas e instruções deixados pelos
+                                                magos que
+                                                tentaram chegar a Ende antes. Cada fragmento é um grão de esperança no
+                                                caminho de
+                                                Frieren.</p>
+                                            <div class="collect-stat">
+                                                <span class="cs-label">Importância</span>
+                                                <div class="cs-bar">
+                                                    <div class="cs-fill gold" style="--w:90%"></div>
+                                                </div>
+                                            </div>
+                                            <div class="collect-rune"><img src="assets/star-icon.png" alt="Star"
+                                                    onerror="this.outerHTML='✦'"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- ═══════════════════════════════════════ -->
+                    <!-- 4. MAGIC SYSTEM — Sistema de Magia -->
+                    <!-- ═══════════════════════════════════════ -->
+                    <section id="magic" class="magic-section">
+                        <div class="magic-bg">
+                            <div class="magic-particles" id="magicParticles"></div>
+                        </div>
+                        <div class="container">
+                            <div class="section-header gs_reveal">
+                                <div class="section-label light">Sistema de Magia</div>
+                                <h2 class="section-title light">A Linguagem do Sobrenatural</h2>
+                            </div>
+
+                            <div class="magic-content">
+                                <!-- Supressão de Mana -->
+                                <div class="magic-card featured gs_reveal">
+                                    <div class="magic-card-header">
+                                        <div class="magic-rune">Ψ</div>
+                                        <h3>Supressão de Mana</h3>
+                                    </div>
+                                    <p>O segredo mais importante da magia humana. Desenvolvida por Flamme para enganar
+                                        os demônios —
+                                        que julgam poder pelo que os olhos veem. Uma maga com mana suprimida parece
+                                        fraca, mas pode
+                                        liberar tudo de uma vez.</p>
+                                    <div class="mana-demo">
+                                        <div class="mana-bar-group">
+                                            <div class="mana-label">Mana Oculta (Frieren)</div>
+                                            <div class="mana-track suppressed">
+                                                <div class="mana-fill gold" style="width: 100%"></div>
+                                                <div class="mana-visible-cap" id="manaVisible"></div>
+                                            </div>
+                                        </div>
+                                        <div class="mana-bar-group">
+                                            <div class="mana-label">Mana Perceptível (Inimigos veem)</div>
+                                            <div class="mana-track">
+                                                <div class="mana-fill purple" id="manaPerceived" style="width: 3%">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <button class="mana-toggle-btn" id="manaToggle">
+                                            <span id="manaToggleText">Liberar Mana</span>
+                                            <div class="btn-glow"></div>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="magic-cards-grid">
+                                    <!-- Zoltraak -->
+                                    <div class="magic-card gs_reveal">
+                                        <div class="magic-card-header">
+                                            <div class="magic-rune purple">ζ</div>
+                                            <h3>Zoltraak</h3>
+                                        </div>
+                                        <p>Criado originalmente por Qual, o Sábio da Corrupção, como uma magia assassina
+                                            demoníaca.
+                                            Após ser dissecada por humanos, foi domesticada como "Magia Ofensiva
+                                            Básica". O que
+                                            antes era proibido, hoje é ensinado a iniciantes.</p>
+                                        <div class="magic-tag">Ofensiva</div>
+                                    </div>
+
+                                    <!-- Magia dos Demônios -->
+                                    <div class="magic-card gs_reveal">
+                                        <div class="magic-card-header">
+                                            <div class="magic-rune red">Δ</div>
+                                            <h3>Magia Demoníaca</h3>
+                                        </div>
+                                        <p>Demônios não criam magia — eles a roubam dos humanos. Incapazes de
+                                            compreender conceitos
+                                            como amor, culpa ou esperança, eles imitam as palavras humanas sem sentir o
+                                            significado.
+                                            Sua magia é poderosa mas vazia.</p>
+                                        <div class="magic-tag red">Inimiga</div>
+                                    </div>
+
+                                    <!-- Magia de Criação -->
+                                    <div class="magic-card gs_reveal">
+                                        <div class="magic-card-header">
+                                            <div class="magic-rune teal">Ω</div>
+                                            <h3>Magia de Ilusão</h3>
+                                        </div>
+                                        <p>A especialidade de Frieren. Ela coleta magias raras durante suas viagens —
+                                            incluindo
+                                            magias sem nenhuma utilidade prática, como as que fazem flores florescerem.
+                                            Para ela,
+                                            colecionar magia é como colecionar memórias.</p>
+                                        <div class="magic-tag teal">Rara</div>
+                                    </div>
+
+                                    <!-- Serie -->
+                                    <div class="magic-card gs_reveal">
+                                        <div class="magic-card-header">
+                                            <div class="magic-rune gold">Σ</div>
+                                            <h3>A Grande Maga Serie</h3>
+                                        </div>
+                                        <p>A maior maga da história humana. Considerada imortal por seu poder. Foi ela
+                                            quem treinou
+                                            Flamme, que treinou Frieren. Serie é o elo entre o passado mítico da magia e
+                                            o presente.
+                                            Arrogante e exigente, mas absolutamente incomparável.</p>
+                                        <div class="magic-tag gold">Lendária</div>
+                                    </div>
+
+                                    <!-- Exame de Mago -->
+                                    <div class="magic-card gs_reveal">
+                                        <div class="magic-card-header">
+                                            <div class="magic-rune silver">≡</div>
+                                            <h3>Exame de Primeiro Grau</h3>
+                                        </div>
+                                        <p>O exame mais difícil da Associação Continental de Magia. Apenas um punhado de
+                                            pessoas
+                                            passa a cada década. Fern o supera com naturalidade, demonstrando que o
+                                            treinamento de
+                                            Frieren a colocou em um nível completamente diferente.</p>
+                                        <div class="magic-tag silver">Institucional</div>
+                                    </div>
+
+                                    <!-- Aureole -->
+                                    <div class="magic-card special gs_reveal">
+                                        <div class="magic-card-header">
+                                            <div class="magic-rune gold"><img src="assets/star-icon.png" alt="Star"
+                                                    onerror="this.outerHTML='✦'"></div>
+                                            <h3>Magia de Aureole</h3>
+                                        </div>
+                                        <p>O objetivo final da jornada. Aureole é a terra onde as almas descansam, na
+                                            cidade de
+                                            Ende. Segundo a lenda, uma magia lá permite se comunicar com os mortos.
+                                            Frieren quer
+                                            usar esse poder para falar uma última vez com Himmel.</p>
+                                        <div class="magic-tag special">Objetivo Final</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- WebGL -->
+                            <div class="webgl-section gs_reveal">
+                                <div class="webgl-label">Visualização de Mana</div>
+                                <div class="aura-container" id="webgl-aura-container">
+                                    <!-- WebGL injetado por webgl-magic.js -->
+                                </div>
+                                <div class="webgl-controls">
+                                    <button id="toggle-mana-btn" class="magic-btn">Suprimir Mana</button>
+                                    <div class="webgl-desc">Observe como a mana se expande e contrai — o segredo de
+                                        Flamme que
+                                        enganou os demônios por séculos.</div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- NOVO: MANA DUALITY (Efeito 3) -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="mana-duality-section">
+            <div class="mana-panel">
+                <div class="mp-bg-strips">
+                    <div class="mp-strip">SUPPRESSED</div>
+                    <div class="mp-strip">SUPPRESSED</div>
+                    <div class="mp-strip">SUPPRESSED</div>
+                </div>
+                <div class="mp-content">
+                    <div class="mp-badge">
+                        <svg class="mp-circle-svg" viewBox="0 0 100 100">
+                            <ellipse cx="50" cy="50" rx="45" ry="45" fill="none" stroke="var(--gold)"
+                                stroke-width="1.5"></ellipse>
+                        </svg>
+                    </div>
+                    <span class="mp-word suppressed-word">SUPPRESSED</span>
+                    <span class="mp-sub">Estado Natural</span>
+                    <span class="mp-scratch"></span>
+                    <p class="mp-desc">"Os demônios julgam o poder de um mago pela mana que veem. Ao esconder seu
+                        verdadeiro poder por séculos, você se torna uma presa irresistível e fatal."</p>
+                </div>
+            </div>
+            <div class="mana-panel">
+                <div class="mp-bg-strips">
+                    <div class="mp-strip">UNLEASHED</div>
+                    <div class="mp-strip">UNLEASHED</div>
+                    <div class="mp-strip">UNLEASHED</div>
+                </div>
+                <div class="mp-content">
+                    <div class="mp-badge">
+                        <svg class="mp-circle-svg" viewBox="0 0 100 100">
+                            <ellipse cx="50" cy="50" rx="45" ry="45" fill="none" stroke="var(--zoltraak)"
+                                stroke-width="1.5"></ellipse>
+                        </svg>
+                    </div>
+                    <span class="mp-word unleashed-word">UNLEASHED</span>
+                    <span class="mp-sub">Magia Verdadeira</span>
+                    <span class="mp-scratch unleashed-scratch"></span>
+                    <p class="mp-desc">O peso de mil anos de prática focado em um único momento. Quando a restrição cai,
+                        não há combate — apenas o julgamento da Guilhotina invertida.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- NOVO: ERA DOS HERÓIS / NOVA JORNADA -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="era-section" id="era">
+            <div class="era-bg" id="eraBg"></div>
+            <div class="era-overlay-himmel" id="eraOverlayHimmel"></div>
+            <div class="era-overlay-fern" id="eraOverlayFern"></div>
+
+            <div class="era-container">
+                <div class="era-label-top gs_reveal">Escolha sua Jornada</div>
+
+                <div class="era-toggle-group">
+                    <div class="era-option active" id="eraHimmel" data-era="himmel">
+                        <div class="era-rune-draw">
+                            <svg class="era-rune-svg" viewBox="0 0 200 60">
+                                <path class="era-rune-path" d="M10,50 Q50,10 100,30 T190,20" />
+                            </svg>
+                        </div>
+                        <span class="era-era-name">A Era dos Heróis</span>
+                        <p class="era-sub">Himmel · Heiter · Eisen · Frieren</p>
+                        <div class="era-aura himmel-aura-glow"></div>
+                    </div>
+
+                    <div class="era-divider">
+                        <div class="era-divider-line"></div>
+                        <span class="era-divider-symbol"><img src="assets/time-icon.png" alt="Time"
+                                onerror="this.outerHTML='⧖'"></span>
+                        <div class="era-divider-line"></div>
+                    </div>
+
+                    <div class="era-option" id="eraFern" data-era="fern">
+                        <div class="era-rune-draw">
+                            <svg class="era-rune-svg" viewBox="0 0 200 60">
+                                <path class="era-rune-path fern-path" d="M10,20 Q50,50 100,30 T190,50" />
+                            </svg>
+                        </div>
+                        <span class="era-era-name">A Nova Jornada</span>
+                        <p class="era-sub">Frieren · Fern · Stark</p>
+                        <div class="era-aura fern-aura-glow"></div>
+                    </div>
+                </div>
+
+                <div class="era-scene" id="eraScene">
+                    <div class="era-scene-himmel active" id="eraSceneHimmel">
+                        <div class="era-scene-bg-text">HIMMEL</div>
+                        <div class="era-scene-content">
+                            <div class="era-scene-icon">☀️</div>
+                            <h3 class="era-scene-title">A Jornada do Herói</h3>
+                            <p class="era-scene-desc">Dez anos de aventura. Quatro amigos. O mundo salvo — e o tempo
+                                desperdiçado. Eram anos dourados que Frieren deixou passar como areia entre os dedos.
+                                Mas cada memória ainda pulsa.</p>
+                            <div class="era-scene-chars">
+                                <span class="esc-tag himmel-tag">Himmel</span>
+                                <span class="esc-tag">Heiter</span>
+                                <span class="esc-tag">Eisen</span>
+                                <span class="esc-tag frieren-tag">Frieren</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="era-scene-fern" id="eraSceneFern">
+                        <div class="era-scene-bg-text fern-bg">AUREOLE</div>
+                        <div class="era-scene-content">
+                            <div class="era-scene-icon">🌙</div>
+                            <h3 class="era-scene-title">A Nova Jornada</h3>
+                            <p class="era-scene-desc">Norte. Sempre ao norte. Frieren aprendeu a sentir o tempo junto
+                                com Fern e Stark. Uma fogueira ao anoitecer, uma conversa silenciosa — e a promessa de
+                                uma última despedida em Aureole.</p>
+                            <div class="era-scene-chars">
+                                <span class="esc-tag frieren-tag">Frieren</span>
+                                <span class="esc-tag fern-tag">Fern</span>
+                                <span class="esc-tag stark-tag">Stark</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- 5. ARCS — Arcos da Jornada -->
+        <!-- ═══════════════════════════════════════ -->
+        <section id="arcs" class="arcs-section">
+            <div class="container">
+                <div class="section-header gs_reveal">
+                    <div class="section-label">A Jornada</div>
+                    <h2 class="section-title">Arcos da Obra</h2>
+                    <p class="section-subtitle">Cada arco aprofunda o que significa lembrar de alguém.</p>
+                </div>
+
+                <div id="arc-carousel-root" class="arc-carousel-wrapper">
+                    <div class="arc-fan-carousel">
+                        <div class="arc-fan-track" id="arcFanTrack">
+                            <div class="arc-fan-item">
+                                <div class="afi-num">01</div>
+                                <div class="afi-body">
+                                    <div class="afi-tag">Prólogo</div>
+                                    <div class="afi-title">Além da Jornada do Herói</div>
+                                    <div class="afi-desc">A derrota do Rei Demônio. A última chuva de meteoros. A morte
+                                        de Himmel 50 anos depois. Frieren percebe que não conhecia ninguém do grupo — e
+                                        parte para remediar isso.</div>
+                                    <div class="afi-themes"><span>Luto</span><span>Memória</span><span>Início</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="arc-fan-item">
+                                <div class="afi-num">02</div>
+                                <div class="afi-body">
+                                    <div class="afi-tag">Aquisição de Aprendiz</div>
+                                    <div class="afi-title">Fern & Heiter</div>
+                                    <div class="afi-desc">O Padre Heiter está morrendo e pede a Frieren que cuide de
+                                        Fern. Frieren reluta, mas acaba aceitando. A cena final com Heiter — um adeus
+                                        tranquilo e sábio — estabelece o tom de toda a obra.</div>
+                                    <div class="afi-themes"><span>Aceitação</span><span>Legado</span><span>Tempo</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="arc-fan-item">
+                                <div class="afi-num">03</div>
+                                <div class="afi-body">
+                                    <div class="afi-tag">Confronto</div>
+                                    <div class="afi-title">Aura, a Guilhotina</div>
+                                    <div class="afi-desc">A primeira grande ameaça: Aura, um dos Sete Sábios. Ela usa a
+                                        Balança da Obediência. Frieren, fingindo ser fraca com sua mana suprimida, a
+                                        força a iniciar o ritual — e então libera séculos de mana oculta de uma vez.
+                                    </div>
+                                    <div class="afi-themes">
+                                        <span>Revelação</span><span>Estratégia</span><span>Poder</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="arc-fan-item">
+                                <div class="afi-num">04</div>
+                                <div class="afi-body">
+                                    <div class="afi-tag">Credencial</div>
+                                    <div class="afi-title">O Exame de Primeiro Grau</div>
+                                    <div class="afi-desc">Para entrar no norte, Frieren e Fern precisam do credencial de
+                                        primeiro grau. O exame é brutal. A introdução de Serie, a Grande Maga, e o clone
+                                        de água na dungeon expandem o sistema mágico exponencialmente.</div>
+                                    <div class="afi-themes">
+                                        <span>Crescimento</span><span>Hierarquia</span><span>Competição</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="arc-fan-item">
+                                <div class="afi-num">05</div>
+                                <div class="afi-body">
+                                    <div class="afi-tag">El Dorado</div>
+                                    <div class="afi-title">Macht e a Transmutação</div>
+                                    <div class="afi-desc">Macht, um Sábio demoníaco, usa Di Goloze para transformar tudo
+                                        em ouro. Sua tentativa trágica de compreender "culpa" e "malícia" humana revela
+                                        que demônios são incapazes de realmente sentir — apenas imitar.</div>
+                                    <div class="afi-themes"><span>Natureza
+                                            Demoníaca</span><span>Empatia</span><span>Limite</span></div>
+                                </div>
+                            </div>
+                            <div class="arc-fan-item">
+                                <div class="afi-num">06</div>
+                                <div class="afi-body">
+                                    <div class="afi-tag">Flashback</div>
+                                    <div class="afi-title">O Monumento da Deusa</div>
+                                    <div class="afi-desc">Uma viagem involuntária ao passado — Frieren encontra o grupo
+                                        do Herói no auge da jornada. Ver Himmel jovem e vivo, sabendo que ele vai
+                                        morrer, é uma das sequências mais emocionalmente devastadoras do anime moderno.
+                                    </div>
+                                    <div class="afi-themes"><span>Passado</span><span>Nostalgia</span><span>Perda</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="arc-fan-item">
+                                <div class="afi-num">∞</div>
+                                <div class="afi-body">
+                                    <div class="afi-tag">Destino Final</div>
+                                    <div class="afi-title">Aureole — Ende</div>
+                                    <div class="afi-desc">A jornada culmina em Ende, onde antes ficava o castelo do Rei
+                                        Demônio. Lá está Aureole — a terra das almas. Frieren busca a possibilidade de
+                                        dizer o que nunca disse enquanto havia tempo: que Himmel importava.</div>
+                                    <div class="afi-themes"><span>Redenção</span><span>Despedida</span><span>Paz</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="arc-carousel-controls">
+                        <button class="arc-carousel-btn" id="arcPrev">❮</button>
+                        <div class="arc-carousel-dots" id="arcDots"></div>
+                        <button class="arc-carousel-btn" id="arcNext">❯</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- NOVO: HIMMEL SPLIT SLIDER (Efeito 4) -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="himmel-split-section" id="himmelSplit">
+            <div class="himmel-bg-text">THE HERO</div>
+            <div class="himmel-top-label">A Passagem do Tempo</div>
+
+            <div class="himmel-side himmel-side-a" id="himmelSideA">
+                <div class="himmel-face">
+                    <div class="himmel-symbol"><img src="assets/star-symbol.png" alt="Star Symbol"
+                            onerror="this.outerHTML='✧'"></div>
+                    <div class="himmel-era">O Herói Himmel</div>
+                </div>
+                <div class="himmel-label-a">Era de Ouro</div>
+            </div>
+
+            <div class="himmel-side himmel-side-b" id="himmelSideB">
+                <div class="himmel-face muted">
+                    <div class="himmel-symbol"><img src="assets/star-symbol.png" alt="Star Symbol"
+                            onerror="this.outerHTML='✧'"></div>
+                    <div class="himmel-era">Estátua de Himmel</div>
+                </div>
+                <div class="himmel-label-b">Presente</div>
+            </div>
+
+            <div class="himmel-line" id="himmelLine">
+                <div class="himmel-handle"><img src="assets/handle-icon.png" alt="Handle" onerror="this.outerHTML='⧖'">
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- 6. WORLD — O Mundo -->
+        <!-- ═══════════════════════════════════════ -->
+        <section id="world" class="world-section">
+            <div class="container">
+                <div class="section-header gs_reveal">
+                    <div class="section-label">Lore</div>
+                    <h2 class="section-title">O Mundo de Frieren</h2>
+                </div>
+                <div class="world-grid">
+                    <div class="world-card gs_reveal">
+                        <div class="world-icon">🏔</div>
+                        <h3>O Continente Central</h3>
+                        <p>O cenário principal da obra. Uma vasta terra com cidades-estado independentes, unidas pela
+                            Associação Continental de Magia. O norte é vasto e inexplorado — o caminho para Ende.</p>
+                    </div>
+                    <div class="world-card gs_reveal">
+                        <div class="world-icon">🏯</div>
+                        <h3>Ende — A Cidade Final</h3>
+                        <p>No extremo norte do continente. Local onde ficava o castelo do Rei Demônio. Agora em ruínas,
+                            esconde Aureole — a terra onde as almas dos mortos repousam. Destino final de Frieren.</p>
+                    </div>
+                    <div class="world-card gs_reveal">
+                        <div class="world-icon">📜</div>
+                        <h3>Associação Continental de Magia</h3>
+                        <p>O órgão que regula a prática da magia. Classifica magos em graus (primeiro grau sendo o mais
+                            alto). Serie é sua figura mais poderosa. A política interna é complexa e frequentemente
+                            corrupta.</p>
+                    </div>
+                    <div class="world-card gs_reveal">
+                        <div class="world-icon">👁</div>
+                        <h3>Os Demônios</h3>
+                        <p>Seres que aprenderam a falar a linguagem humana para enganar e devorar humanos. São incapazes
+                            de sentir emoções genuínas — apenas imitam. Os Sete Sábios dos Demônios são os mais
+                            poderosos.</p>
+                    </div>
+                    <div class="world-card gs_reveal">
+                        <div class="world-icon">⚔</div>
+                        <h3>As Guerras Demoníacas</h3>
+                        <p>Milênios de conflito entre humanos e demônios. Foram Flamme e Serie que mudaram o rumo —
+                            criando a técnica de supressão de mana e permitindo que humanos finalmente lutassem em pé de
+                            igualdade.</p>
+                    </div>
+                    <div class="world-card gs_reveal">
+                        <div class="world-icon"><img src="assets/star-icon.png" alt="Star" onerror="this.outerHTML='✦'">
+                        </div>
+                        <h3>Os Elfos e Anões</h3>
+                        <p>Raças de vida longa que convivem com humanos. Elfos como Frieren vivem milênios; anões como
+                            Eisen, centenas de anos. Para ambos, os humanos são seres efêmeros — e dolorosamente
+                            preciosos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- NOVO: MEMORIES PARALLAX (Efeito 5) -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="memories-section">
+            <div class="container">
+                <div class="memories-title gs_reveal">
+                    <div class="section-label">Fragmentos</div>
+                    <h2 class="section-title light">Memórias Assíncronas</h2>
+                    <p class="section-subtitle">O tempo flui de maneira diferente dependendo de quem o vive.</p>
+                </div>
+            </div>
+
+            <svg class="mem-curves" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+                <path d="M 0,200 C 300,50 700,300 1000,100" />
+                <path d="M 0,500 C 400,600 600,200 1000,400" />
+                <path d="M 0,800 C 300,900 800,600 1000,850" />
+            </svg>
+
+            <div class="mem-item" style="top: 20%; left: 10%;">
+                <div class="mem-card gs_reveal">
+                    <div class="mc-visual"><img src="assets/flower.png" alt="Flower" onerror="this.outerHTML='🌸'">
+                    </div>
+                    <div class="mc-info">
+                        <div class="mc-event">10 Anos Juntos</div>
+                        <div class="mc-title">Magia de Flores</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mem-item" style="top: 40%; left: 70%;">
+                <div class="mem-card gs_reveal">
+                    <div class="mc-visual"><img src="assets/shooting-star.png" alt="Shooting Star"
+                            onerror="this.outerHTML='🌠'"></div>
+                    <div class="mc-info">
+                        <div class="mc-event">A Promessa</div>
+                        <div class="mc-title">Chuva de Meteoros</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mem-item" style="top: 60%; left: 20%;">
+                <div class="mem-card gs_reveal">
+                    <div class="mc-visual"><img src="assets/snowflake.png" alt="Snowflake"
+                            onerror="this.outerHTML='❄️'"></div>
+                    <div class="mc-info">
+                        <div class="mc-event">Inverno no Norte</div>
+                        <div class="mc-title">A Flor do Gelo</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mem-item" style="top: 80%; left: 60%;">
+                <div class="mem-card gs_reveal">
+                    <div class="mc-visual"><img src="assets/ring.png" alt="Ring" onerror="this.outerHTML='💍'"></div>
+                    <div class="mc-info">
+                        <div class="mc-event">O Presente</div>
+                        <div class="mc-title">Anel de Lótus Espelhado</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- 7. LEGACY — O Legado da Obra -->
+        <!-- ═══════════════════════════════════════ -->
+        <section id="legacy" class="legacy-section">
+            <div class="legacy-bg"></div>
+            <div class="container">
+                <div class="section-header gs_reveal">
+                    <div class="section-label light">Por Que Importa</div>
+                    <h2 class="section-title light">O Legado de Frieren</h2>
+                </div>
+                <div class="legacy-content">
+                    <div class="legacy-quote gs_reveal">
+                        <blockquote>
+                            "Frieren não é sobre um herói salvando o mundo. É sobre uma pessoa aprendendo a chorar pelo
+                            que perdeu."
+                        </blockquote>
+                    </div>
+                    <div class="legacy-stats gs_reveal">
+                        <div class="legacy-stat">
+                            <div class="legacy-stat-num">9.4</div>
+                            <div class="legacy-stat-label">Nota no MyAnimeList</div>
+                        </div>
+                        <div class="legacy-stat">
+                            <div class="legacy-stat-num">#1</div>
+                            <div class="legacy-stat-label">Anime do Ano 2023 (vários rankings)</div>
+                        </div>
+                        <div class="legacy-stat">
+                            <div class="legacy-stat-num">28</div>
+                            <div class="legacy-stat-label">Episódios do Anime</div>
+                        </div>
+                        <div class="legacy-stat">
+                            <div class="legacy-stat-num">130+</div>
+                            <div class="legacy-stat-label">Capítulos do Mangá</div>
+                        </div>
+                    </div>
+                    <div class="legacy-text gs_reveal">
+                        <p>Frieren revolucionou o gênero fantasy ao inverter o foco narrativo: em vez de mostrar a
+                            jornada épica, mostra o <em>depois</em>. A vitória é o ponto de partida, não a chegada. O
+                            que resta quando o herói morre e o monstro cai?</p>
+                        <p>A obra questiona o que realmente significa <em>conhecer alguém</em>. Frieren passou 10 anos
+                            com Himmel mas não o conheceu de verdade. Só depois de perdê-lo ela começa a procurar — e
+                            essa busca tardia, melancólica e bela, é o coração da série.</p>
+                        <p>É uma obra que faz o espectador pensar nos seus próprios relacionamentos, no tempo que não
+                            aproveitou, nas palavras que não disse. E nisso, transcende o anime e se torna algo
+                            universal.</p>
+                    </div>
+                </div>
+
+                <!-- Meteoros - cena final -->
+                <div class="meteors-scene gs_reveal">
+                    <div class="meteors-stars" id="legacyStars"></div>
+                    <div class="meteors-rain" id="meteorsRain"></div>
+                    <div class="meteors-text">
+                        <span class="met-label">Era Meteors</span>
+                        <p>"Você vai se lembrar de mim?"</p>
+                        <p>— Himmel, o Herói</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-sigil">
+            <svg viewBox="0 0 100 100" width="60">
+                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--gold)" stroke-width="0.5" opacity="0.4" />
+                <circle cx="50" cy="50" r="3" fill="var(--gold)" opacity="0.6" />
+            </svg>
+        </div>
+        <div class="footer-content">
+            <div class="footer-logo">フリーレン · Frieren</div>
+            <p class="footer-text">Fan site não oficial dedicado à obra <em>Frieren: Beyond Journey's End</em></p>
+            <p class="footer-text small">Mangá: Kanehito Yamada & Tsukasa Abe · Anime: Madhouse · Desenvolvido com HTML,
+                CSS & GSAP</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="webgl-magic.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
